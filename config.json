@@ -1,13 +1,33 @@
 {
+  "publishedId": "",
   "spreadsheetId": "1T3dMKax59ukgGhL7KPKkIVaaw4EfBiuWnfl1F8ifLEo",
   "title": "UK Trip Itinerary – Dec 2026 to Jan 2027",
   "homeTimeZone": "Europe/London",
   "tabs": {
-    "daily": { "gid": "411706191", "name": "Daily Itinerary" },
-    "transport": { "gid": "368181767", "name": "Flights & Transport" },
-    "accommodation": { "gid": "244517981", "name": "Accommodation" },
-    "activities": { "gid": "1683367664", "name": "Activities & Bookings" },
-    "todo": { "gid": "725790332", "name": "To-Do Before We Go" }
+    "daily": {
+      "gid": "411706191",
+      "name": "Daily Itinerary"
+    },
+    "transport": {
+      "gid": "368181767",
+      "name": "Flights & Transport"
+    },
+    "accommodation": {
+      "gid": "244517981",
+      "name": "Accommodation"
+    },
+    "activities": {
+      "gid": "1683367664",
+      "name": "Activities & Bookings"
+    },
+    "todo": {
+      "gid": "725790332",
+      "name": "To-Do Before We Go"
+    }
   },
-  "hiddenColumns": ["Booking ref", "Cost", "Currency"]
+  "hiddenColumns": [
+    "Booking ref",
+    "Cost",
+    "Currency"
+  ]
 }

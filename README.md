@@ -7,8 +7,9 @@ An easy-to-read, mobile-friendly web page built from the family trip spreadsheet
 
 `.github/workflows/update.yml` runs every 15 minutes:
 
-1. Downloads each tab of the Google Sheet as CSV (the sheet must stay shared as
-   *Anyone with the link can view*).
+1. Downloads each tab of the Google Sheet as CSV. The sheet itself can stay private:
+   the tabs are read from the sheet's **Publish to web** link (`publishedId` in `config.json`,
+   the long `2PACX-…` part of that link). Only publish the tabs the page needs, not Budget.
 2. Writes `data/trip.json`. If nothing changed, it stops there.
 3. If something changed, it commits the new data and rebuilds and publishes the page with GitHub Pages.
 

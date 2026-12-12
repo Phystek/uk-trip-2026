@@ -15,6 +15,7 @@ import json
 import re
 import shutil
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -30,10 +31,23 @@ MONTHS = {m: i for i, m in enumerate(
 
 
 def fetch_csv(gid):
-    url = (f"https://docs.google.com/spreadsheets/d/{CONFIG['spreadsheetId']}"
-           f"/export?format=csv&gid={gid}")
+    pub = CONFIG.get("publishedId", "").strip()
+    if pub:
+        # "File > Share > Publish to web" link: the sheet itself can stay private.
+        url = (f"https://docs.google.com/spreadsheets/d/e/{pub}"
+               f"/pub?gid={gid}&single=true&output=csv")
+    else:
+        url = (f"https://docs.google.com/spreadsheets/d/{CONFIG['spreadsheetId']}"
+               f"/export?format=csv&gid={gid}")
     req = urllib.request.Request(url, headers={"User-Agent": "trip-itinerary-builder"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    try:
+        resp = urllib.request.urlopen(req, timeout=60)
+    except urllib.error.HTTPError as e:
+        raise SystemExit(
+            f"Google returned HTTP {e.code} for tab gid={gid}. The sheet is not readable without "
+            "signing in: publish the tabs (File > Share > Publish to web) and put the ID from the "
+            "published link into config.json as publishedId.")
+    with resp:
         body = resp.read().decode("utf-8")
         ctype = resp.headers.get("Content-Type", "")
     if "text/csv" not in ctype:
