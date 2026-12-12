@@ -24,6 +24,8 @@ jobs:
       deploy: ${{ steps.check.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always start from the latest data, even if a run was queued behind another
 
       - name: Fetch the spreadsheet
         run: python3 scripts/build.py fetch
