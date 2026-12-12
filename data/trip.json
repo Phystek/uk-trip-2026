@@ -1,8 +1,8 @@
 {
  "title": "UK Trip Itinerary – Dec 2026 to Jan 2027",
  "homeTimeZone": "Europe/London",
- "lastChanged": "2026-12-12T15:33:22+00:00",
- "contentHash": "b9a4346404809567d29b38220ef014dde7e3086d26001b4143e572da3002a354",
+ "lastChanged": "2026-12-12T15:48:50+00:00",
+ "contentHash": "e9f7c74a4f523255462168cbddf8ec403fcf51d4b087c14963f4eef367045e2a",
  "sections": {
   "daily": {
    "name": "Daily Itinerary",
@@ -624,18 +624,18 @@
      "_date": "2026-12-09"
     },
     {
-     "Date": "15 Jan 2027",
+     "Date": "14 Jan 2027",
      "Type": "Flight",
      "From": "London",
      "To": "Sydney (SYD)",
-     "Depart (local)": "",
-     "Arrive (local)": "",
+     "Depart (local)": "9:10 AM (Thu 14 Jan)",
+     "Arrive (local)": "8:00 PM (Thu 14 Jan)",
      "Carrier / Operator": "",
      "Flight / Train no.": "",
      "Seats": "",
      "Status": "Booked",
      "Notes": "Return",
-     "_date": "2027-01-15"
+     "_date": "2027-01-14"
     }
    ]
   },
