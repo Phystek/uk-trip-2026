@@ -1,0 +1,767 @@
+{
+ "title": "UK Trip Itinerary – Dec 2026 to Jan 2027",
+ "homeTimeZone": "Europe/London",
+ "lastChanged": "2026-12-12T15:33:22+00:00",
+ "contentHash": "b9a4346404809567d29b38220ef014dde7e3086d26001b4143e572da3002a354",
+ "sections": {
+  "daily": {
+   "name": "Daily Itinerary",
+   "columns": [
+    "Date",
+    "Day",
+    "Location / Base",
+    "Morning",
+    "Afternoon",
+    "Evening",
+    "Getting around",
+    "Accommodation",
+    "Notes",
+    "Booking status"
+   ],
+   "dateColumn": "Date",
+   "days": [
+    {
+     "date": "2026-12-09",
+     "fields": {
+      "Date": "9 Dec 2026",
+      "Day": "Wed",
+      "Location / Base": "Flying over night",
+      "Morning": "Amanda lunch 12 - 2.30",
+      "Afternoon": "Bubs Taxi\nPick up at 5.20pm",
+      "Evening": "FLIGHT: 9:10PM",
+      "Getting around": "-",
+      "Accommodation": "-",
+      "Notes": "Depart Sydney",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "fields": {
+      "Date": "10 Dec 2026",
+      "Day": "Thu",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "Arrive at London Stansted - 12.05PM",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "fields": {
+      "Date": "11 Dec 2026",
+      "Day": "Fri",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "fields": {
+      "Date": "12 Dec 2026",
+      "Day": "Sat",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-13",
+     "fields": {
+      "Date": "13 Dec 2026",
+      "Day": "Sun",
+      "Location / Base": "Visiting Audrey",
+      "Morning": "Visiting Audrey",
+      "Afternoon": "Visiting Audrey",
+      "Evening": "Carols at the pub 8pm",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-14",
+     "fields": {
+      "Date": "14 Dec 2026",
+      "Day": "Mon",
+      "Location / Base": "",
+      "Morning": "AGM at 7AM",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "fields": {
+      "Date": "15 Dec 2026",
+      "Day": "Tue",
+      "Location / Base": "",
+      "Morning": "Whipsnade",
+      "Afternoon": "Whipsnade",
+      "Evening": "David has dinner with Joe and Paul (in Bedford?)",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "fields": {
+      "Date": "16 Dec 2026",
+      "Day": "Wed",
+      "Location / Base": "",
+      "Morning": "Pick car up Slip End - 11am",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "fields": {
+      "Date": "17 Dec 2026",
+      "Day": "Thu",
+      "Location / Base": "Dave away (Uni Boys)",
+      "Morning": "Lee and Pete come to meet Nolan",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-18",
+     "fields": {
+      "Date": "18 Dec 2026",
+      "Day": "Fri",
+      "Location / Base": "Dave away (Uni Boys)",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-19",
+     "fields": {
+      "Date": "19 Dec 2026",
+      "Day": "Sat",
+      "Location / Base": "Dave away (Uni Boys)",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-20",
+     "fields": {
+      "Date": "20 Dec 2026",
+      "Day": "Sun",
+      "Location / Base": "",
+      "Morning": "Photo shoot 10am",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "fields": {
+      "Date": "21 Dec 2026",
+      "Day": "Mon",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "fields": {
+      "Date": "22 Dec 2026",
+      "Day": "Tue",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "fields": {
+      "Date": "23 Dec 2026",
+      "Day": "Wed",
+      "Location / Base": "",
+      "Morning": "10:15\nFrosts Garden Centre - Santa",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "fields": {
+      "Date": "24 Dec 2026",
+      "Day": "Thu",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Christmas Eve, Roger visiting Sam's",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "fields": {
+      "Date": "25 Dec 2026",
+      "Day": "Fri",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Christmas Day (UK public holiday – most things closed), Roger at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "fields": {
+      "Date": "26 Dec 2026",
+      "Day": "Sat",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Boxing Day (UK public holiday),Roger at Sams (leaving this day)",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "fields": {
+      "Date": "27 Dec 2026",
+      "Day": "Sun",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "fields": {
+      "Date": "28 Dec 2026",
+      "Day": "Mon",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Boxing Day substitute bank holiday",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "fields": {
+      "Date": "29 Dec 2026",
+      "Day": "Tue",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "fields": {
+      "Date": "30 Dec 2026",
+      "Day": "Wed",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "fields": {
+      "Date": "31 Dec 2026",
+      "Day": "Thu",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "New Year's Eve, Keira at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "fields": {
+      "Date": "1 Jan 2027",
+      "Day": "Fri",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "New Year's Day (UK public holiday), Keira at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "fields": {
+      "Date": "2 Jan 2027",
+      "Day": "Sat",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "fields": {
+      "Date": "3 Jan 2027",
+      "Day": "Sun",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "fields": {
+      "Date": "4 Jan 2027",
+      "Day": "Mon",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "fields": {
+      "Date": "5 Jan 2027",
+      "Day": "Tue",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "fields": {
+      "Date": "6 Jan 2027",
+      "Day": "Wed",
+      "Location / Base": "Amanda Iceland",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "fields": {
+      "Date": "7 Jan 2027",
+      "Day": "Thu",
+      "Location / Base": "Amanda Iceland",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "fields": {
+      "Date": "8 Jan 2027",
+      "Day": "Fri",
+      "Location / Base": "Amanda Iceland",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "fields": {
+      "Date": "9 Jan 2027",
+      "Day": "Sat",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-10",
+     "fields": {
+      "Date": "10 Jan 2027",
+      "Day": "Sun",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "fields": {
+      "Date": "11 Jan 2027",
+      "Day": "Mon",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-12",
+     "fields": {
+      "Date": "12 Jan 2027",
+      "Day": "Tue",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "fields": {
+      "Date": "13 Jan 2027",
+      "Day": "Wed",
+      "Location / Base": "",
+      "Morning": "",
+      "Afternoon": "",
+      "Evening": "AIRPORT HOTEL",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Linda at Sams",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "fields": {
+      "Date": "14 Jan 2027",
+      "Day": "Thu",
+      "Location / Base": "FLIGHT",
+      "Morning": "FLIGHT: 9:10AM",
+      "Afternoon": "FLYING",
+      "Evening": "FLYING",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "",
+      "Booking status": ""
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "fields": {
+      "Date": "15 Jan 2027",
+      "Day": "Fri",
+      "Location / Base": "FLIGHT",
+      "Morning": "FLYING",
+      "Afternoon": "FLYING",
+      "Evening": "ARRIVE: 18:35",
+      "Getting around": "",
+      "Accommodation": "",
+      "Notes": "Fly home",
+      "Booking status": ""
+     }
+    }
+   ]
+  },
+  "transport": {
+   "name": "Flights & Transport",
+   "columns": [
+    "Date",
+    "Type",
+    "From",
+    "To",
+    "Depart (local)",
+    "Arrive (local)",
+    "Carrier / Operator",
+    "Flight / Train no.",
+    "Seats",
+    "Status",
+    "Notes"
+   ],
+   "dateColumn": "Date",
+   "rows": [
+    {
+     "Date": "9 Dec 2026",
+     "Type": "Flight",
+     "From": "Sydney (SYD)",
+     "To": "London",
+     "Depart (local)": "",
+     "Arrive (local)": "",
+     "Carrier / Operator": "",
+     "Flight / Train no.": "",
+     "Seats": "",
+     "Status": "Booked",
+     "Notes": "Outbound",
+     "_date": "2026-12-09"
+    },
+    {
+     "Date": "15 Jan 2027",
+     "Type": "Flight",
+     "From": "London",
+     "To": "Sydney (SYD)",
+     "Depart (local)": "",
+     "Arrive (local)": "",
+     "Carrier / Operator": "",
+     "Flight / Train no.": "",
+     "Seats": "",
+     "Status": "Booked",
+     "Notes": "Return",
+     "_date": "2027-01-15"
+    }
+   ]
+  },
+  "accommodation": {
+   "name": "Accommodation",
+   "columns": [
+    "Check-in",
+    "Check-out",
+    "Nights",
+    "Location",
+    "Property",
+    "Address",
+    "Booked via",
+    "Contact / Phone",
+    "Status",
+    "Notes"
+   ],
+   "dateColumn": "Check-in",
+   "rows": []
+  },
+  "activities": {
+   "name": "Activities & Bookings",
+   "columns": [
+    "Date",
+    "Time",
+    "Activity / Event",
+    "Location",
+    "Booking needed?",
+    "Status",
+    "Who's keen",
+    "Link",
+    "Notes"
+   ],
+   "dateColumn": "Date",
+   "rows": []
+  },
+  "todo": {
+   "name": "To-Do Before We Go",
+   "columns": [
+    "Done?",
+    "Task",
+    "Owner",
+    "Due by",
+    "Notes"
+   ],
+   "doneColumn": "Done?",
+   "taskColumn": "Task",
+   "rows": [
+    {
+     "Done?": "FALSE",
+     "Task": "Check passports valid for the whole trip",
+     "Owner": "Both",
+     "Due by": "1 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Apply for UK ETA (Electronic Travel Authorisation)",
+     "Owner": "Both",
+     "Due by": "1 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Buy travel insurance",
+     "Owner": "David",
+     "Due by": "1 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Notify banks / set up travel card for GBP",
+     "Owner": "Both",
+     "Due by": "5 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Arrange phone roaming or UK eSIM",
+     "Owner": "Both",
+     "Due by": "5 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Online check-in for outbound flight",
+     "Owner": "David",
+     "Due by": "8 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Book Christmas Day plans (most transport doesn't run)",
+     "Owner": "Both",
+     "Due by": "5 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Book New Year's Eve plans",
+     "Owner": "Both",
+     "Due by": "5 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Pack winter clothes (UK Dec–Jan is ~2–8 °C)",
+     "Owner": "Both",
+     "Due by": "8 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "UK plug adapters (Type G)",
+     "Owner": "David",
+     "Due by": "8 Dec 2026",
+     "Notes": ""
+    },
+    {
+     "Done?": "FALSE",
+     "Task": "Arrange mail / plants / home security while away",
+     "Owner": "Amanda",
+     "Due by": "8 Dec 2026",
+     "Notes": ""
+    }
+   ]
+  }
+ }
+}

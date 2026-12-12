@@ -1,0 +1,68 @@
+name: Update itinerary from the spreadsheet
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may delay scheduled runs at busy times)
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: itinerary
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.check.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the spreadsheet
+        run: python3 scripts/build.py fetch
+
+      - name: Commit if the sheet changed
+        id: check
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Sheet unchanged."
+            # Still deploy for manual runs and code pushes, not for routine schedule checks.
+            if [ "${{ github.event_name }}" = "schedule" ]; then echo "deploy=false" >> "$GITHUB_OUTPUT"; else echo "deploy=true" >> "$GITHUB_OUTPUT"; fi
+          else
+            git config user.name "itinerary-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "Update itinerary from spreadsheet"
+            git push
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build the page
+        if: steps.check.outputs.deploy == 'true'
+        run: python3 scripts/build.py render
+
+      - uses: actions/configure-pages@v5
+        if: steps.check.outputs.deploy == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outputs.deploy == 'true'
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

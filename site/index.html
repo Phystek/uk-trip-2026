@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the itinerary</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1 id="trip-title">{{TITLE}}</h1>
+      <p id="trip-status" class="trip-status" aria-live="polite"></p>
+      <div class="header-actions">
+        <button type="button" id="jump-today" class="btn btn-primary">Go to today</button>
+        <div class="text-size" role="group" aria-label="Text size">
+          <button type="button" class="btn" data-size="-1" aria-label="Smaller text">A−</button>
+          <button type="button" class="btn" data-size="1" aria-label="Larger text">A+</button>
+        </div>
+      </div>
+    </div>
+    <nav class="section-nav" aria-label="Sections">
+      <ul class="wrap">
+        <li><a href="#days">Day by day</a></li>
+        <li><a href="#transport">Flights &amp; transport</a></li>
+        <li><a href="#accommodation">Where we're staying</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#todo">To-do</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section id="overview" aria-labelledby="overview-h">
+      <h2 id="overview-h" class="visually-hidden">Calendar overview</h2>
+      <div id="calendar" class="calendar"></div>
+      <ul class="legend" aria-label="Key">
+        <li><span class="swatch travel" aria-hidden="true">✈</span> Travel day</li>
+        <li><span class="swatch holiday" aria-hidden="true">★</span> UK holiday / key date</li>
+        <li><span class="swatch weekend" aria-hidden="true"></span> Weekend</li>
+        <li><span class="swatch planned" aria-hidden="true">•</span> Something planned</li>
+      </ul>
+    </section>
+
+    <section id="days" aria-labelledby="days-h">
+      <h2 id="days-h">Day by day</h2>
+      <div class="filters">
+        <label for="search">Search the itinerary</label>
+        <input type="search" id="search" placeholder="e.g. Santa, Whipsnade, Sams" autocomplete="off">
+        <label class="check"><input type="checkbox" id="hide-empty"> Hide days with nothing planned</label>
+        <label class="check"><input type="checkbox" id="hide-past"> Hide days that have passed</label>
+        <p id="filter-count" class="filter-count" aria-live="polite"></p>
+      </div>
+      <div id="day-list"></div>
+    </section>
+
+    <section id="transport" aria-labelledby="transport-h">
+      <h2 id="transport-h">Flights &amp; transport</h2>
+      <div id="transport-list"></div>
+    </section>
+
+    <section id="accommodation" aria-labelledby="accommodation-h">
+      <h2 id="accommodation-h">Where we're staying</h2>
+      <div id="accommodation-list"></div>
+    </section>
+
+    <section id="activities" aria-labelledby="activities-h">
+      <h2 id="activities-h">Activities &amp; bookings</h2>
+      <div id="activities-list"></div>
+    </section>
+
+    <section id="todo" aria-labelledby="todo-h">
+      <h2 id="todo-h">To-do before we go</h2>
+      <div id="todo-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="updated"></p>
+      <p>This page is rebuilt automatically from the family spreadsheet. Changes there show up here within about 15 minutes.</p>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap">This page needs JavaScript turned on to show the itinerary.</p></noscript>
+  <script type="application/json" id="trip-data">{{TRIP_DATA}}</script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,2 +1,39 @@
-# uk-trip-2026
-Family UK trip itinerary (Dec 2026 – Jan 2027), auto-built from Google Sheets
+# UK trip itinerary
+
+An easy-to-read, mobile-friendly web page built from the family trip spreadsheet.
+**The spreadsheet stays the place to make changes.** This repo just turns it into a page.
+
+## How it updates
+
+`.github/workflows/update.yml` runs every 15 minutes:
+
+1. Downloads each tab of the Google Sheet as CSV (the sheet must stay shared as
+   *Anyone with the link can view*).
+2. Writes `data/trip.json`. If nothing changed, it stops there.
+3. If something changed, it commits the new data and rebuilds and publishes the page with GitHub Pages.
+
+To update straight away, open **Actions → Update itinerary from the spreadsheet → Run workflow**.
+
+## What the page shows
+
+- A calendar of the whole trip (travel days, UK holidays, weekends) that jumps to any day
+- Day-by-day cards with search, "hide empty days" and "hide past days" filters, and a *Go to today* button
+- Flights & transport, accommodation, activities and the to-do list
+- Larger/smaller text buttons, dark mode, keyboard and screen-reader friendly, prints cleanly
+
+Booking references, costs and the Budget tab are **left off** the public page on purpose.
+Edit `hiddenColumns` in `config.json` to change which columns are hidden.
+
+## Spreadsheet tips
+
+- Keep the column headings in row 1. New columns are picked up automatically.
+- Days are recognised by the `Date` column (e.g. `12 Dec 2026`).
+- Days are tagged as **travel** if they mention a flight, flying, depart, arrive or airport,
+  and as **holiday / key date** if they mention a public/bank holiday, Christmas, Boxing Day or New Year.
+
+## Running locally
+
+```sh
+python3 scripts/build.py fetch    # needs internet access to Google Sheets
+python3 scripts/build.py render   # writes _site/index.html
+```
