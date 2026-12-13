@@ -267,6 +267,67 @@
     }).catch(function () { /* offline: keep the cached forecast */ });
   }
 
+  // ---------- today & tomorrow ----------
+  var TIME_RE = /\b(\d{1,2})(?:[:.](\d{2}))?\s*([ap])\.?m\b\.?|\b(\d{1,2})[:.](\d{2})\b/ig;
+  function timesIn(text, col) {
+    var out = [], m;
+    TIME_RE.lastIndex = 0;
+    while ((m = TIME_RE.exec(text))) {
+      var h, min;
+      if (m[3]) { h = +m[1] % 12 + (/p/i.test(m[3]) ? 12 : 0); min = +(m[2] || 0); }
+      else { h = +m[4]; min = +m[5]; if (h < 12 && /afternoon|evening/i.test(col)) h += 12; }
+      if (h < 24 && min < 60) out.push([h, min]);
+    }
+    return out;
+  }
+  function renderToday() {
+    var host = document.getElementById("today-panel");
+    if (!host) return;
+    host.textContent = "";
+    var t = todayISO();
+    if (!dayByDate[t]) { host.hidden = true; return; }
+    host.hidden = false;
+    host.appendChild(el("h2", { id: "today-h", class: "visually-hidden", text: "Today and tomorrow" }));
+    var now = Date.now(), nextMarked = false;
+    [[t, "Today"], [addDays(t, 1), "Tomorrow"]].forEach(function (pair) {
+      var d = dayByDate[pair[0]];
+      if (!d) return;
+      var card = el("article", { class: "now-card" + (pair[1] === "Today" ? " is-today" : "") });
+      var h = el("h3", null, [el("span", { class: "now-label", text: pair[1] }), " ",
+        el("span", { class: "now-date", text: fmt(d.date, { weekday: "long", day: "numeric", month: "long" }) })]);
+      if (d.base) h.appendChild(el("span", { class: "badge base", text: d.base }));
+      card.appendChild(h);
+      var fl = flightByDate[d.date];
+      if (fl && fl.at) card.appendChild(el("p", { class: "flight-note", text: "✈ Flight " + clock(fl.at) + ". Be at the airport by " + clock(beAtAirport(fl)) + "." }));
+      if (d.entries.length) {
+        var ul = el("ul", { class: "now-list" });
+        d.entries.forEach(function (e) {
+          var text = e[1].split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean).join(" · ");
+          var li = el("li", null, [el("span", { class: "now-col", text: e[0] }), " ", el("span", { text: text })]);
+          var times = timesIn(e[1], e[0]);
+          if (times.length) {
+            var at = zoned(d.date, times[0][0], times[0][1]);
+            if (at > now) {
+              var cls = "badge when";
+              if (!nextMarked) { cls += " next"; nextMarked = true; li.className = "is-next"; }
+              li.appendChild(el("span", { class: cls, text: (li.className ? "Next · " : "") + untilText(at - now) }));
+            } else if (pair[1] === "Today") li.className = "done";
+          }
+          ul.appendChild(li);
+        });
+        card.appendChild(ul);
+      } else if (!d.base) {
+        card.appendChild(el("p", { class: "nothing", text: "Nothing planned yet." }));
+      }
+      if (WX) card.appendChild(el("div", { class: "wx-slot", "data-date": d.date }));
+      var more = el("a", { href: "#" + d.id, class: "now-more", text: "See the full day" });
+      more.addEventListener("click", function (ev) { ev.preventDefault(); goToDay(d.date); });
+      card.appendChild(more);
+      host.appendChild(card);
+    });
+    fillWeather();
+  }
+
   // ---------- freshness: "updated X ago", edit link, new-version check ----------
   (function () {
     var edit = document.getElementById("edit-sheet");
@@ -276,6 +337,7 @@
     function tick() {
       if (data.lastChanged) fresh.textContent = "Last sheet change: " + agoText(data.lastChanged);
       renderFlightPanel();
+      renderToday();
     }
     tick();
     setInterval(tick, 60000);
