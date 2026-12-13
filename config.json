@@ -25,6 +25,12 @@
       "name": "To-Do Before We Go"
     }
   },
+  "weather": {
+    "place": "Luton area",
+    "latitude": 51.85,
+    "longitude": -0.45
+  },
+  "airportHoursBefore": 3,
   "hiddenColumns": [
     "Booking ref",
     "Cost",
