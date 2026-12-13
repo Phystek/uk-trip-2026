@@ -26,9 +26,9 @@
     }
   },
   "weather": {
-    "place": "Luton area",
-    "latitude": 51.85,
-    "longitude": -0.45
+    "place": "Ampthill area",
+    "latitude": 52.03,
+    "longitude": -0.49
   },
   "airportHoursBefore": 3,
   "hiddenColumns": [
