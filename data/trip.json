@@ -1,8 +1,8 @@
 {
  "title": "UK Trip Itinerary – Dec 2026 to Jan 2027",
  "homeTimeZone": "Europe/London",
- "lastChanged": "2026-12-13T19:34:02+00:00",
- "contentHash": "42b809f43a8761a4750fa5475510477479e24921aee91e299c3ffddb69208f04",
+ "lastChanged": "2026-12-13T19:39:00+00:00",
+ "contentHash": "b82abd12018020a48a7c3e1bfffe18f92800cc5bacdb09f37ff73370ea548555",
  "sections": {
   "daily": {
    "name": "Daily Itinerary",
@@ -22,6 +22,7 @@
    "days": [
     {
      "date": "2026-12-09",
+     "row": 2,
      "fields": {
       "Date": "9 Dec 2026",
       "Day": "Wed",
@@ -37,6 +38,7 @@
     },
     {
      "date": "2026-12-10",
+     "row": 3,
      "fields": {
       "Date": "10 Dec 2026",
       "Day": "Thu",
@@ -52,6 +54,7 @@
     },
     {
      "date": "2026-12-11",
+     "row": 4,
      "fields": {
       "Date": "11 Dec 2026",
       "Day": "Fri",
@@ -67,6 +70,7 @@
     },
     {
      "date": "2026-12-12",
+     "row": 5,
      "fields": {
       "Date": "12 Dec 2026",
       "Day": "Sat",
@@ -82,6 +86,7 @@
     },
     {
      "date": "2026-12-13",
+     "row": 6,
      "fields": {
       "Date": "13 Dec 2026",
       "Day": "Sun",
@@ -97,6 +102,7 @@
     },
     {
      "date": "2026-12-14",
+     "row": 7,
      "fields": {
       "Date": "14 Dec 2026",
       "Day": "Mon",
@@ -112,6 +118,7 @@
     },
     {
      "date": "2026-12-15",
+     "row": 8,
      "fields": {
       "Date": "15 Dec 2026",
       "Day": "Tue",
@@ -127,6 +134,7 @@
     },
     {
      "date": "2026-12-16",
+     "row": 9,
      "fields": {
       "Date": "16 Dec 2026",
       "Day": "Wed",
@@ -142,6 +150,7 @@
     },
     {
      "date": "2026-12-17",
+     "row": 10,
      "fields": {
       "Date": "17 Dec 2026",
       "Day": "Thu",
@@ -157,6 +166,7 @@
     },
     {
      "date": "2026-12-18",
+     "row": 11,
      "fields": {
       "Date": "18 Dec 2026",
       "Day": "Fri",
@@ -172,6 +182,7 @@
     },
     {
      "date": "2026-12-19",
+     "row": 12,
      "fields": {
       "Date": "19 Dec 2026",
       "Day": "Sat",
@@ -187,6 +198,7 @@
     },
     {
      "date": "2026-12-20",
+     "row": 13,
      "fields": {
       "Date": "20 Dec 2026",
       "Day": "Sun",
@@ -202,6 +214,7 @@
     },
     {
      "date": "2026-12-21",
+     "row": 14,
      "fields": {
       "Date": "21 Dec 2026",
       "Day": "Mon",
@@ -217,6 +230,7 @@
     },
     {
      "date": "2026-12-22",
+     "row": 15,
      "fields": {
       "Date": "22 Dec 2026",
       "Day": "Tue",
@@ -232,6 +246,7 @@
     },
     {
      "date": "2026-12-23",
+     "row": 16,
      "fields": {
       "Date": "23 Dec 2026",
       "Day": "Wed",
@@ -247,6 +262,7 @@
     },
     {
      "date": "2026-12-24",
+     "row": 17,
      "fields": {
       "Date": "24 Dec 2026",
       "Day": "Thu",
@@ -262,6 +278,7 @@
     },
     {
      "date": "2026-12-25",
+     "row": 18,
      "fields": {
       "Date": "25 Dec 2026",
       "Day": "Fri",
@@ -277,6 +294,7 @@
     },
     {
      "date": "2026-12-26",
+     "row": 19,
      "fields": {
       "Date": "26 Dec 2026",
       "Day": "Sat",
@@ -292,6 +310,7 @@
     },
     {
      "date": "2026-12-27",
+     "row": 20,
      "fields": {
       "Date": "27 Dec 2026",
       "Day": "Sun",
@@ -307,6 +326,7 @@
     },
     {
      "date": "2026-12-28",
+     "row": 21,
      "fields": {
       "Date": "28 Dec 2026",
       "Day": "Mon",
@@ -322,6 +342,7 @@
     },
     {
      "date": "2026-12-29",
+     "row": 22,
      "fields": {
       "Date": "29 Dec 2026",
       "Day": "Tue",
@@ -337,6 +358,7 @@
     },
     {
      "date": "2026-12-30",
+     "row": 23,
      "fields": {
       "Date": "30 Dec 2026",
       "Day": "Wed",
@@ -352,6 +374,7 @@
     },
     {
      "date": "2026-12-31",
+     "row": 24,
      "fields": {
       "Date": "31 Dec 2026",
       "Day": "Thu",
@@ -367,6 +390,7 @@
     },
     {
      "date": "2027-01-01",
+     "row": 25,
      "fields": {
       "Date": "1 Jan 2027",
       "Day": "Fri",
@@ -382,6 +406,7 @@
     },
     {
      "date": "2027-01-02",
+     "row": 26,
      "fields": {
       "Date": "2 Jan 2027",
       "Day": "Sat",
@@ -397,6 +422,7 @@
     },
     {
      "date": "2027-01-03",
+     "row": 27,
      "fields": {
       "Date": "3 Jan 2027",
       "Day": "Sun",
@@ -412,6 +438,7 @@
     },
     {
      "date": "2027-01-04",
+     "row": 28,
      "fields": {
       "Date": "4 Jan 2027",
       "Day": "Mon",
@@ -427,6 +454,7 @@
     },
     {
      "date": "2027-01-05",
+     "row": 29,
      "fields": {
       "Date": "5 Jan 2027",
       "Day": "Tue",
@@ -442,6 +470,7 @@
     },
     {
      "date": "2027-01-06",
+     "row": 30,
      "fields": {
       "Date": "6 Jan 2027",
       "Day": "Wed",
@@ -457,6 +486,7 @@
     },
     {
      "date": "2027-01-07",
+     "row": 31,
      "fields": {
       "Date": "7 Jan 2027",
       "Day": "Thu",
@@ -472,6 +502,7 @@
     },
     {
      "date": "2027-01-08",
+     "row": 32,
      "fields": {
       "Date": "8 Jan 2027",
       "Day": "Fri",
@@ -487,6 +518,7 @@
     },
     {
      "date": "2027-01-09",
+     "row": 33,
      "fields": {
       "Date": "9 Jan 2027",
       "Day": "Sat",
@@ -502,6 +534,7 @@
     },
     {
      "date": "2027-01-10",
+     "row": 34,
      "fields": {
       "Date": "10 Jan 2027",
       "Day": "Sun",
@@ -517,6 +550,7 @@
     },
     {
      "date": "2027-01-11",
+     "row": 35,
      "fields": {
       "Date": "11 Jan 2027",
       "Day": "Mon",
@@ -532,6 +566,7 @@
     },
     {
      "date": "2027-01-12",
+     "row": 36,
      "fields": {
       "Date": "12 Jan 2027",
       "Day": "Tue",
@@ -547,6 +582,7 @@
     },
     {
      "date": "2027-01-13",
+     "row": 37,
      "fields": {
       "Date": "13 Jan 2027",
       "Day": "Wed",
@@ -562,6 +598,7 @@
     },
     {
      "date": "2027-01-14",
+     "row": 38,
      "fields": {
       "Date": "14 Jan 2027",
       "Day": "Thu",
@@ -577,6 +614,7 @@
     },
     {
      "date": "2027-01-15",
+     "row": 39,
      "fields": {
       "Date": "15 Jan 2027",
       "Day": "Fri",
