@@ -81,10 +81,11 @@ def table(text):
     hidden = {h.lower() for h in CONFIG.get("hiddenColumns", [])}
     keep = [i for i, h in enumerate(header) if h and h.lower() not in hidden]
     out = []
-    for r in rows[1:]:
+    for n, r in enumerate(rows[1:], start=2):
         r = r + [""] * (len(header) - len(r))
         rec = {header[i]: r[i].strip() for i in keep}
         if any(v for v in rec.values()):
+            rec["_row"] = n  # sheet row number, for "Edit in sheet" links
             out.append(rec)
     return {"columns": [header[i] for i in keep], "rows": out}
 
@@ -102,10 +103,11 @@ def build_daily(t):
     date_col = first_key(cols, r"^date$", r"date")
     days = []
     for rec in t["rows"]:
+        row = rec.pop("_row", None)
         iso = parse_date(rec.get(date_col, "")) if date_col else None
         if not iso:
             continue  # skips the colour "Key:" row and any notes below the table
-        days.append({"date": iso, "fields": rec})
+        days.append({"date": iso, "row": row, "fields": rec})
     days.sort(key=lambda d: d["date"])
     return {"columns": cols, "dateColumn": date_col, "days": days}
 
@@ -116,6 +118,7 @@ def build_rows_with_dates(t):
     date_col = first_key(cols, r"^date$", r"check-?in", r"date")
     rows = []
     for rec in t["rows"]:
+        rec.pop("_row", None)
         # Ignore summary rows like ',Total nights,0' that have no date.
         if date_col and not parse_date(rec.get(date_col, "")):
             continue
@@ -133,6 +136,7 @@ def build_todo(t):
     task_col = first_key(cols, r"task")
     items = []
     for rec in t["rows"]:
+        rec.pop("_row", None)
         if task_col and not rec.get(task_col):
             continue  # unticked empty checkbox rows
         items.append(rec)
@@ -182,6 +186,13 @@ def cmd_fetch(from_dir=None):
 
 def cmd_render():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    # Page settings from config.json, added at render time so they never count as a sheet change.
+    data["settings"] = {
+        "sheetUrl": f"https://docs.google.com/spreadsheets/d/{CONFIG['spreadsheetId']}/edit",
+        "tabGids": {k: v["gid"] for k, v in CONFIG["tabs"].items()},
+        "weather": CONFIG.get("weather"),
+        "airportHoursBefore": CONFIG.get("airportHoursBefore", 3),
+    }
     if SITE_OUT.exists():
         shutil.rmtree(SITE_OUT)
     shutil.copytree(SITE_SRC, SITE_OUT)

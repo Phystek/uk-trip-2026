@@ -25,6 +25,12 @@
       "name": "To-Do Before We Go"
     }
   },
+  "weather": {
+    "place": "Ampthill area",
+    "latitude": 52.03,
+    "longitude": -0.49
+  },
+  "airportHoursBefore": 3,
   "hiddenColumns": [
     "Booking ref",
     "Cost",

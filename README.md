@@ -20,6 +20,12 @@ To update straight away, open **Actions → Update itinerary from the spreadshee
 - A calendar of the whole trip (travel days, UK holidays, weekends) that jumps to any day
 - Day-by-day cards with search, "hide empty days" and "hide past days" filters, and a *Go to today* button
 - Flights & transport, accommodation, activities and the to-do list
+- *Today* and *Tomorrow* cards at the top, with live countdowns to anything that has a time (8pm, 10:15, 7AM)
+- A weather forecast on each upcoming day (up to 16 days ahead, from Open-Meteo). Set the place in `config.json` → `weather`
+- A "next flight" panel: countdown, when to be at the airport (`airportHoursBefore` in `config.json`, default 3) and,
+  once a flight number is in the Flights & Transport tab, a live flight status link
+- An *Edit in sheet* button, an *Edit this day* link on each day, how long ago the sheet last changed,
+  and a "the spreadsheet has changed" prompt when a newer version is published while the page is open
 - Larger/smaller text buttons, dark mode, keyboard and screen-reader friendly, prints cleanly
 
 Booking references, costs and the Budget tab are **left off** the public page on purpose.

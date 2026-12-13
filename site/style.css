@@ -75,6 +75,19 @@ a { color: var(--accent); }
 .btn:hover { border-color: var(--accent); }
 .btn-primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
 
+.btn-link { display: inline-flex; align-items: center; text-decoration: none; }
+.fresh { margin: 0; color: var(--muted); font-size: .9rem; }
+.flight-panel { background: var(--travel); color: var(--travel-ink); border-radius: var(--radius); padding: .6rem .9rem; margin: 0 0 .75rem; }
+.flight-panel p { margin: 0; }
+.flight-panel .badge { background: var(--surface); }
+.flight-panel ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.flight-panel a { color: inherit; font-weight: 600; }
+.new-version {
+  position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 50; width: min(34rem, calc(100% - 2rem));
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .75rem 1rem;
+  background: var(--surface); border: 2px solid var(--accent); border-radius: var(--radius); box-shadow: 0 6px 24px rgba(0,0,0,.25);
+}
+.new-version[hidden], .flight-panel[hidden] { display: none; }
 .section-nav { background: var(--surface); border-top: 1px solid var(--border); }
 .section-nav ul { list-style: none; display: flex; gap: .25rem; overflow-x: auto; padding-top: .35rem; padding-bottom: .35rem; margin: 0 auto; }
 .section-nav a {
@@ -84,6 +97,24 @@ a { color: var(--accent); }
 .section-nav a:hover, .section-nav a[aria-current="true"] { background: var(--weekend); }
 /* Keep the section links visible while scrolling */
 body > header { position: sticky; top: calc(-1 * var(--header-top, 0px)); z-index: 20; }
+
+/* Today & tomorrow */
+.today-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.today-panel[hidden] { display: none; }
+.now-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.1rem; }
+.now-card.is-today { box-shadow: 0 0 0 3px var(--today); }
+.now-card h3 { margin: 0 0 .5rem; font-size: 1.15rem; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; }
+.now-label { text-transform: uppercase; letter-spacing: .05em; font-size: .85rem; color: var(--muted); }
+.now-card p { margin: 0 0 .5rem; }
+.now-card .nothing { color: var(--muted); font-style: italic; }
+.now-list { list-style: none; padding: 0; margin: 0 0 .5rem; display: grid; gap: .45rem; }
+.now-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .5rem; }
+.now-col { font-weight: 600; color: var(--muted); font-size: .9rem; min-width: 5.5rem; }
+.now-list li.done > span:not(.now-col) { color: var(--muted); text-decoration: line-through; }
+.now-list li.is-next { font-weight: 600; }
+.badge.when { background: var(--weekend); font-weight: 600; }
+.badge.when.next { background: var(--today); color: #1c1c1e; }
+.now-more { display: inline-block; margin-top: .5rem; font-size: .95rem; }
 
 /* Calendar */
 .calendar { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
@@ -136,7 +167,8 @@ body > header { position: sticky; top: calc(-1 * var(--header-top, 0px)); z-inde
 .day.holiday { border-left-color: var(--holiday-ink); }
 .day.today { box-shadow: 0 0 0 3px var(--today); }
 .day.past { opacity: .75; }
-.day.empty .day-body { color: var(--muted); font-style: italic; }
+.day.empty .day-body .nothing { color: var(--muted); font-style: italic; }
+.day-body > p { margin: 0; }
 .day h3 { margin: 0; font-size: 1.2rem; display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; }
 .day h3 .num { color: var(--muted); font-weight: 400; font-size: .9rem; }
 .badge { font-size: .8rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; background: var(--weekend); color: var(--text); }
@@ -152,6 +184,11 @@ body > header { position: sticky; top: calc(-1 * var(--header-top, 0px)); z-inde
   .day dl { grid-template-columns: 1fr; gap: 0; }
   .day dd { margin-bottom: .5rem; }
 }
+.weather { color: var(--muted); font-size: .95rem; margin-top: .5rem !important; }
+.weather .wx-place { font-size: .85rem; }
+.flight-note { font-weight: 600; color: var(--travel-ink); background: var(--travel); border-radius: 8px; padding: .35rem .6rem; margin-bottom: .6rem !important; }
+.edit-day { margin-top: .5rem !important; font-size: .9rem; }
+.edit-day a { color: var(--muted); }
 mark { background: var(--today); color: #1c1c1e; border-radius: 3px; padding: 0 2px; }
 
 /* Generic entry cards (transport, stays, activities, to-do) */
@@ -173,7 +210,7 @@ mark { background: var(--today); color: #1c1c1e; border-radius: 3px; padding: 0 
 .site-footer { margin-top: 3rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
 
 @media print {
-  .section-nav, .header-actions, .filters, .skip-link, .legend { display: none !important; }
+  .section-nav, .header-actions, .filters, .skip-link, .legend, .edit-day, .new-version { display: none !important; }
   body > header { position: static; }
   body { background: #fff; color: #000; }
   .day, .card, .month { break-inside: avoid; box-shadow: none !important; }
