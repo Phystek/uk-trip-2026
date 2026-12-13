@@ -1,8 +1,8 @@
 {
  "title": "UK Trip Itinerary – Dec 2026 to Jan 2027",
  "homeTimeZone": "Europe/London",
- "lastChanged": "2026-12-12T15:48:50+00:00",
- "contentHash": "e9f7c74a4f523255462168cbddf8ec403fcf51d4b087c14963f4eef367045e2a",
+ "lastChanged": "2026-12-13T19:34:02+00:00",
+ "contentHash": "42b809f43a8761a4750fa5475510477479e24921aee91e299c3ffddb69208f04",
  "sections": {
   "daily": {
    "name": "Daily Itinerary",
@@ -630,8 +630,8 @@
      "To": "Sydney (SYD)",
      "Depart (local)": "9:10 AM (Thu 14 Jan)",
      "Arrive (local)": "8:00 PM (Thu 14 Jan)",
-     "Carrier / Operator": "",
-     "Flight / Train no.": "",
+     "Carrier / Operator": "Emirates",
+     "Flight / Train no.": "EK8",
      "Seats": "",
      "Status": "Booked",
      "Notes": "Return",
