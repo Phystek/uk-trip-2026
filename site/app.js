@@ -335,7 +335,9 @@
     if (link) { edit.href = link; edit.hidden = false; }
     var fresh = document.getElementById("fresh");
     function tick() {
-      if (data.lastChanged) fresh.textContent = "Last sheet change: " + agoText(data.lastChanged);
+      var txt = data.lastChanged ? "Last sheet change: " + agoText(data.lastChanged) : "";
+      if (!navigator.onLine) txt = "📴 Offline, showing the saved copy. " + txt;
+      fresh.textContent = txt;
       renderFlightPanel();
       renderToday();
     }
@@ -352,7 +354,25 @@
         .catch(function () {});
     }
     setInterval(check, 5 * 60000);
-    document.addEventListener("visibilitychange", function () { if (!document.hidden) { tick(); check(); } });
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) { tick(); check(); refreshOffline(); } });
+    window.addEventListener("online", function () { tick(); check(); refreshOffline(); });
+    window.addEventListener("offline", tick);
+
+    // ---------- offline copy (service worker) ----------
+    function refreshOffline() {
+      if (navigator.onLine && navigator.serviceWorker && navigator.serviceWorker.controller)
+        navigator.serviceWorker.controller.postMessage("refresh");
+    }
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      navigator.serviceWorker.register("sw.js").then(function (reg) {
+        // Ask Android Chrome to refresh the saved copy in the background (installed app only; best effort).
+        if (reg.periodicSync) {
+          navigator.permissions.query({ name: "periodic-background-sync" }).then(function (p) {
+            if (p.state === "granted") reg.periodicSync.register("refresh-itinerary", { minInterval: 3 * 3600000 }).catch(function () {});
+          }).catch(function () {});
+        }
+      }).catch(function () {});
+    }
   })();
 
   // ---------- header status ----------
@@ -440,7 +460,7 @@
   var hideEmpty = document.getElementById("hide-empty");
   var hidePast = document.getElementById("hide-past");
   hideEmpty.checked = store("hideEmpty") === "1";
-  hidePast.checked = store("hidePast") === "1";
+  hidePast.checked = store("showPast") !== "1"; // past days hidden unless someone chose to show them
 
   function renderDays() {
     var host = document.getElementById("day-list");
@@ -497,13 +517,13 @@
   var t;
   search.addEventListener("input", function () { clearTimeout(t); t = setTimeout(renderDays, 150); });
   hideEmpty.addEventListener("change", function () { store("hideEmpty", hideEmpty.checked ? "1" : "0"); renderDays(); });
-  hidePast.addEventListener("change", function () { store("hidePast", hidePast.checked ? "1" : "0"); renderDays(); });
+  hidePast.addEventListener("change", function () { store("showPast", hidePast.checked ? "0" : "1"); renderDays(); });
 
   function goToDay(date) {
     var node = document.getElementById("day-" + date);
     if (!node) { // hidden by a filter: clear filters so the day can be shown
       search.value = ""; hideEmpty.checked = false; hidePast.checked = false;
-      store("hideEmpty", "0"); store("hidePast", "0");
+      // Only for this visit: next time the page opens, past days are hidden again.
       renderDays();
       node = document.getElementById("day-" + date);
     }
